@@ -1,0 +1,30 @@
+{
+  "formatId": "podcast-editing",
+  "name": "Video Podcast & Talkshow Editing",
+  "orientation": "landscape",
+  "compositions": [
+    { "id": "PodcastBahagiaLandscape", "width": 1920, "height": 1080, "fps": 30 }
+  ],
+  "pacing": {
+    "cutRhythm": "speaker-and-topic",
+    "bpm": null,
+    "wordsPerSceneTarget": 45
+  },
+  "audioSync": {
+    "mode": "raw-podcast-audio",
+    "source": "public/media/raw/podcast-bahagia.mp4",
+    "durationSec": 51.167,
+    "durationFrames": 1535
+  },
+  "podcast": {
+    "durationMode": "podcast-clip",
+    "cameraSetup": "single-cam-mixed-cuts",
+    "contextualVisuals": {
+      "enabled": true,
+      "style": "minimalist-smooth",
+      "landscapePlacement": "side-panel"
+    }
+  },
+  "recommendedStyleGroups": ["teknis-sistem-desain"],
+  "defaultTemplate": "src/components/PodcastLayout.tsx"
+}

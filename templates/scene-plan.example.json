@@ -1,0 +1,124 @@
+{
+  "title": "Contoh: Disiplin kecil, hasil besar",
+  "contentType": "motivasi",
+  "style": {
+    "styleId": "3d-diorama",
+    "cardFile": "style-card.json"
+  },
+  "platform": [
+    "tiktok",
+    "reels",
+    "shorts"
+  ],
+  "language": "id",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "voice": {
+    "source": "ai",
+    "file": "public/audio/vo-full.wav"
+  },
+  "brand": {
+    "accent": "#FFC93C",
+    "background": "#14161C",
+    "watermark": "@akunmu"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "role": "hook",
+      "vo": "Kenapa kamu capek terus, padahal tidur cukup?",
+      "visual3d": "bola energi redup melayang di ruang gelap, perlahan membesar",
+      "camera": {
+        "move": "push-in",
+        "mode": "settle",
+        "from": [
+          0,
+          0.5,
+          9
+        ],
+        "to": [
+          0,
+          0.2,
+          6
+        ],
+        "fov": 40
+      },
+      "onScreenText": null,
+      "sfx": [
+        "whoosh-soft"
+      ],
+      "durationFrames": 96,
+      "renderTech": "r3f"
+    },
+    {
+      "id": 2,
+      "role": "isi",
+      "vo": "Bukan karena kurang tenaga, tapi karena kebiasaan kecil yang menguras.",
+      "visual3d": "tiga balok kecil jatuh dan menumpuk, satu per satu",
+      "camera": {
+        "move": "dolly-samping",
+        "mode": "flow",
+        "from": [
+          -3,
+          1,
+          8
+        ],
+        "to": [
+          3,
+          1,
+          8
+        ],
+        "fov": 42
+      },
+      "onScreenText": "kebiasaan kecil",
+      "sfx": [
+        "pop"
+      ],
+      "durationFrames": 120,
+      "renderTech": "r3f"
+    },
+    {
+      "id": 3,
+      "role": "payoff-cta",
+      "vo": "Mulai dari satu langkah hari ini. Simpan video ini sebagai pengingat.",
+      "visual3d": "tangga bercahaya hangat terbentuk menuju atas",
+      "camera": {
+        "move": "tilt-up",
+        "mode": "settle",
+        "from": [
+          0,
+          -1,
+          8
+        ],
+        "to": [
+          0,
+          2,
+          7
+        ],
+        "fov": 38
+      },
+      "onScreenText": null,
+      "sfx": [
+        "riser-short",
+        "ding"
+      ],
+      "durationFrames": 120,
+      "renderTech": "r3f"
+    }
+  ],
+  "captions": {
+    "wordsFile": "public/captions/words.json",
+    "keywordsPerSentence": 2
+  },
+  "music": {
+    "file": "public/audio/bgm.mp3",
+    "volumeRelativeToVO": 0.12
+  },
+  "notes": [
+    "durationFrames diisi ulang dari durasi audio nyata setelah VO jadi.",
+    "Semua nilai di atas hanya contoh bentuk data, bukan konten final."
+  ]
+}

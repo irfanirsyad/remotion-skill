@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build & Remotion caches
+.remotion/
+dist/
+build/
+*.tsbuildinfo
+
+# Large raw footage & archive files (exceeds GitHub 100MB limit)
+raw fotage/
+referensi podcast/
+*.zip
+omdown.site_*.mp4
+
+# Rendered video outputs (keep preview PNGs if desired, ignore heavy MP4s)
+**/out/*.mp4
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.log

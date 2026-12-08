@@ -1,0 +1,27 @@
+{
+  "name": "podcast-keuangan-cashless",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video Podcast Motion Graphic Landscape (1920x1080) - Cashless & Pemicu Konsumtif (02:04-02:49)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "still:1-intro": "remotion still src/index.ts PodcastKeuanganCashless out/still-1-intro-callout.png --frame=120",
+    "still:2-friction": "remotion still src/index.ts PodcastKeuanganCashless out/still-2-friction-vs-zero.png --frame=465",
+    "still:3-vanish": "remotion still src/index.ts PodcastKeuanganCashless out/still-3-wallet-vanishing.png --frame=745",
+    "still:4-micro": "remotion still src/index.ts PodcastKeuanganCashless out/still-4-micro-callout.png --frame=920",
+    "still:5-domino": "remotion still src/index.ts PodcastKeuanganCashless out/still-5-onetap-domino.png --frame=1295",
+    "render": "remotion render src/index.ts PodcastKeuanganCashless out/podcast-keuangan-cashless-16x9.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "formatId": "podcast-editing",
+  "name": "Video Podcast & Talkshow Editing",
+  "orientation": "both",
+  "compositions": [
+    { "id": "PodcastLandscape", "width": 1920, "height": 1080, "fps": 30 },
+    { "id": "PodcastPortrait", "width": 1080, "height": 1920, "fps": 30 }
+  ],
+  "pacing": {
+    "cutRhythm": "speaker-and-topic",
+    "bpm": null,
+    "wordsPerSceneTarget": 45
+  },
+  "audioSync": {
+    "mode": "multi-speaker-vo",
+    "source": "raw-podcast-and-vo",
+    "beatIntervalFrames": null
+  },
+  "podcast": {
+    "durationMode": "podcast-clip",
+    "cameraSetup": "multi-cam",
+    "contextualVisuals": {
+      "enabled": true,
+      "style": "minimalist-smooth",
+      "landscapePlacement": "side-panel",
+      "portraitPlacement": "top-card"
+    }
+  },
+  "recommendedStyleGroups": [
+    "teknis-sistem-desain"
+  ],
+  "defaultTemplate": "templates/PodcastLayout.tsx",
+  "notes": "formatId: motion-graphic | code-lyric | 3d-motion | narrative-editing | podcast-editing | custom-hybrid. orientation: portrait | landscape | both."
+}

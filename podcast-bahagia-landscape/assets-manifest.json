@@ -1,0 +1,28 @@
+{
+  "project": "Podcast Landscape - Bahagia Bukan Tentang Memiliki",
+  "generatedAt": "2026-12-08",
+  "assets": [
+    {
+      "id": "raw-podcast-main",
+      "sceneIds": [1, 2, 3, 4],
+      "role": "renderable",
+      "type": "raw-video",
+      "localPath": "public/media/raw/podcast-bahagia.mp4",
+      "sourceName": "Upload Pengguna (Raw Mentahan)",
+      "license": "User-owned",
+      "status": "user-provided",
+      "renderNotes": "1024x576, 51.167s (1535 frames @ 30fps). Diskalakan rapi ke 1920x1080 dengan audio asli aktif (volume=1)."
+    },
+    {
+      "id": "captions-transcript",
+      "sceneIds": [1, 2, 3, 4],
+      "role": "renderable",
+      "type": "captions",
+      "localPath": "public/captions/words.json",
+      "sourceName": "Transkripsi Audio Video Mentahan",
+      "license": "Project-owned",
+      "status": "generated",
+      "renderNotes": "Timing per frasa/kata sinkron 0..51.167s dengan penandaan kata kunci."
+    }
+  ]
+}

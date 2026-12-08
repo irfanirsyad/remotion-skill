@@ -1,0 +1,25 @@
+{
+  "name": "podcast-bahagia-landscape",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Video Podcast Landscape (1920x1080) - Bahagia Bukan Tentang Memiliki",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "still:hook": "remotion still src/index.ts PodcastBahagiaLandscape out/still-hook.png --frame=210",
+    "still:mid": "remotion still src/index.ts PodcastBahagiaLandscape out/still-mid.png --frame=570",
+    "still:end": "remotion still src/index.ts PodcastBahagiaLandscape out/still-end.png --frame=1320",
+    "render": "remotion render src/index.ts PodcastBahagiaLandscape out/podcast-bahagia-16x9.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --audio-codec=aac --audio-bitrate=192k"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "typescript": "^5.6.3"
+  }
+}

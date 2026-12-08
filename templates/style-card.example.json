@@ -1,0 +1,46 @@
+{
+  "styleId": "stickman",
+  "name": "Stickman Bersih",
+  "category": "ilustrasi-karakter-2d",
+  "renderTech": "svg-2d",
+  "selection": {
+    "mode": "auto-pick",
+    "reason": "Topik cerita/edukasi ringan bernada santai paling komunikatif dengan ekspresi pose Stickman dan render 2D cepat."
+  },
+  "remotion": {
+    "packages": [],
+    "template": "templates/Stickman.tsx",
+    "cameraComponent": "templates/Camera2D.tsx",
+    "fpsStep": 1
+  },
+  "palette": {
+    "background": "#F4EFE6",
+    "ink": "#111111",
+    "accent": "#FF6A13",
+    "support": "#2F6FED",
+    "neutral": "#8A8A8A"
+  },
+  "line": { "width": 9, "cap": "round", "texture": "none" },
+  "texture": { "paper": false, "grain": 0.03 },
+  "motion": {
+    "character": "ringan-memantul-sedikit",
+    "spring": { "damping": 16, "stiffness": 170, "mass": 1 },
+    "stagger": 4,
+    "holdFrames": 10
+  },
+  "camera": {
+    "type": "camera2d",
+    "defaultMoves": ["zoom-ke-tokoh", "geser-ikuti-jalan", "tahan-di-payoff"],
+    "breathe": 0.005
+  },
+  "typography": {
+    "family": "Inter",
+    "weight": 800,
+    "subtitleSize": 76,
+    "subtitleStroke": "2px rgba(0,0,0,0.55)"
+  },
+  "elements": ["tokoh-stickman", "properti-garis", "tanda-seru", "panah-coretan"],
+  "avoid": ["gradien-ungu-biru", "bayangan-berlebihan", "tokoh-terlalu-kecil"],
+  "approvedStill": null,
+  "notes": "Isi ulang semua nilai dari gaya terpilih atau hasil ekstraksi referensi pengguna untuk gaya custom. Contoh ini hanya bentuk data."
+}

@@ -1,0 +1,32 @@
+{
+  "styleId": "podcast-opus-motion",
+  "name": "Podcast Kinetic & Dark-Stage Motion (Referensi @brandlogistics)",
+  "category": "teknis-sistem-desain",
+  "renderTech": "svg-2d",
+  "selection": {
+    "mode": "manual",
+    "reason": "Diadaptasi langsung dari 2 video referensi di folder 'referensi podcast': tipografi kinetik tebal di samping pembicara, kartu perbandingan UI gelap, cutaway panggung gelap 3D-feel dengan refleksi lantai, dan subtitle minimalis beraksen coral-orange."
+  },
+  "remotion": {
+    "packages": [],
+    "template": "src/PodcastVideo.tsx",
+    "cameraComponent": "PodcastLayout",
+    "fpsStep": 1
+  },
+  "palette": {
+    "background": "#070B14",
+    "stageGlow": "#111D35",
+    "cardBg": "rgba(15, 20, 30, 0.94)",
+    "ink": "#F8FAFC",
+    "accent": "#FF6B3D",
+    "accentGold": "#F5A623",
+    "support": "#94A3B8",
+    "border": "rgba(255, 255, 255, 0.14)"
+  },
+  "typography": {
+    "family": "Inter, system-ui, sans-serif",
+    "weight": 900,
+    "subtitleSize": 32,
+    "subtitleStroke": "0 3px 14px rgba(0, 0, 0, 0.95)"
+  }
+}
